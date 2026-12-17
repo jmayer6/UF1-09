@@ -1,0 +1,1 @@
+Submission for Microscopy Hackathon 3 problem 1-09. The first part is solved in the "imaging" folder and the second part is solved in the "diffraction" folder. Work was performed in separate VSCode workspaces.
